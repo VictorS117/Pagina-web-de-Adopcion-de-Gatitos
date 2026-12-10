@@ -1,0 +1,34 @@
+<script>
+  const images = document.querySelectorAll('.carousel-images img');
+  const visibleCount = 3;
+  const totalImages = images.length;
+  const imageWidth = images[0].clientWidth + 10; // + margin
+  const carouselImages = document.querySelector('.carousel-images');
+
+  let currentIndex = 0;
+
+  function updateSlidePosition() {
+    const offset = currentIndex * imageWidth;
+    carouselImages.style.transform = `translateX(-${offset}px)`;
+  }
+
+  function moveSlide(direction) {
+    currentIndex += direction * visibleCount;
+
+    if (currentIndex >= totalImages) {
+      currentIndex = 0;
+    } else if (currentIndex < 0) {
+      const remainder = totalImages % visibleCount;
+      currentIndex = remainder === 0 ? totalImages - visibleCount : totalImages - remainder;
+    }
+
+    updateSlidePosition();
+  }
+
+  // Auto avanzar cada 5 segundos
+  setInterval(() => {
+    moveSlide(1);
+  }, 5000);
+
+  window.addEventListener('resize', updateSlidePosition);
+</script>
