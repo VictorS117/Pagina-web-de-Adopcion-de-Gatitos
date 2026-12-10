@@ -86,8 +86,8 @@ try {
     $mail->isSMTP();
     $mail->Host = 'smtp.gmail.com';
     $mail->SMTPAuth = true;
-    $mail->Username = 'alexisleon202@gmail.com'; // <- TU GMAIL
-    $mail->Password = 'onig tqri vrgm ngep';   // <- CONTRASEÑA DE APLICACIÓN
+    $mail->Username = 'TU_CORREO@gmail.com';
+    $mail->Password = 'TU_CONTRASEÑA_DE_APLICACION';   // <- CONTRASEÑA DE APLICACIÓN
     $mail->SMTPSecure = 'tls';
     $mail->Port = 587;
 
