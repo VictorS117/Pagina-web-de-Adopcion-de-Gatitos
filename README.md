@@ -9,4 +9,7 @@ Panel de empleado para agregar, editar y eliminar gatitos (con subida de imagen)
 Panel de administrador para editar usuarios y roles.
 
 Tecnologías
+
 PHP · MySQL · HTML · CSS · JavaScript · Bootstrap 5 · FPDF · PHPMailer · SweetAlert2
+
+Dependencias: Este proyecto requiere descargar e incluir las carpetas fpdf (v1.86) y PHPMailer en la raíz del proyecto para generar certificados PDF y enviar correos.
